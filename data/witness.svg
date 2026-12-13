@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 555" width="1000" height="555" role="img" aria-labelledby="title desc">
+  <title id="title">The 17-vertex graph and its unique maximum independent set</title>
+  <desc id="desc">Filled circles mark vertices 0, 2, 4, 6, 7, 10, 11, 12, 15 and 16. Among the open circles there are three independent edges and isolated vertex 3.</desc>
+  <rect width="1000" height="555" rx="14" fill="#f7f9f8"/>
+  <g stroke-linecap="round">
+    <line x1="313" y1="239" x2="414" y2="239" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="414" y1="239" x2="500" y2="163" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="414" y1="239" x2="500" y2="315" stroke="#cd5925" stroke-width="6"/>
+    <line x1="500" y1="163" x2="500" y2="92" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="500" y1="163" x2="500" y2="315" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="500" y1="92" x2="500" y2="29" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="500" y1="92" x2="200" y2="92" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="500" y1="92" x2="800" y2="92" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="500" y1="315" x2="500" y2="386" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="500" y1="386" x2="200" y2="386" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="500" y1="386" x2="800" y2="386" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="200" y1="92" x2="200" y2="386" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="200" y1="386" x2="112" y2="386" stroke="#cd5925" stroke-width="6"/>
+    <line x1="112" y1="386" x2="46" y2="323" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="112" y1="386" x2="46" y2="449" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="800" y1="92" x2="800" y2="386" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="800" y1="386" x2="888" y2="386" stroke="#cd5925" stroke-width="6"/>
+    <line x1="888" y1="386" x2="954" y2="323" stroke="#8193a3" stroke-width="3.4"/>
+    <line x1="888" y1="386" x2="954" y2="449" stroke="#8193a3" stroke-width="3.4"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="19" font-weight="bold" text-anchor="middle">
+    <g transform="translate(313,239)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">0</text></g>
+    <g transform="translate(414,239)"><circle r="21" fill="#ffffff" stroke="#162f46" stroke-width="3"/><text fill="#162f46" y="6.5">1</text></g>
+    <g transform="translate(500,163)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">2</text></g>
+    <g transform="translate(500,92)"><circle r="21" fill="#ffffff" stroke="#162f46" stroke-width="3"/><text fill="#162f46" y="6.5">3</text></g>
+    <g transform="translate(500,29)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">4</text></g>
+    <g transform="translate(500,315)"><circle r="21" fill="#ffffff" stroke="#162f46" stroke-width="3"/><text fill="#162f46" y="6.5">5</text></g>
+    <g transform="translate(500,386)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">6</text></g>
+    <g transform="translate(200,92)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">7</text></g>
+    <g transform="translate(200,386)"><circle r="21" fill="#ffffff" stroke="#162f46" stroke-width="3"/><text fill="#162f46" y="6.5">8</text></g>
+    <g transform="translate(112,386)"><circle r="21" fill="#ffffff" stroke="#162f46" stroke-width="3"/><text fill="#162f46" y="6.5">9</text></g>
+    <g transform="translate(46,323)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">10</text></g>
+    <g transform="translate(46,449)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">11</text></g>
+    <g transform="translate(800,92)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">12</text></g>
+    <g transform="translate(800,386)"><circle r="21" fill="#ffffff" stroke="#162f46" stroke-width="3"/><text fill="#162f46" y="6.5">13</text></g>
+    <g transform="translate(888,386)"><circle r="21" fill="#ffffff" stroke="#162f46" stroke-width="3"/><text fill="#162f46" y="6.5">14</text></g>
+    <g transform="translate(954,323)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">15</text></g>
+    <g transform="translate(954,449)"><circle r="21" fill="#006a68" stroke="#006a68" stroke-width="3"/><text fill="#ffffff" y="6.5">16</text></g>
+  </g>
+  <path d="M40 490H960" stroke="#cad4d9"/>
+  <g font-family="Arial,sans-serif" fill="#162f46" font-size="18">
+    <circle cx="70" cy="522" r="10" fill="#006a68"/><text x="90" y="528">Maximum independent set (10)</text>
+    <circle cx="410" cy="522" r="9" fill="white" stroke="#162f46" stroke-width="2.5"/><text x="430" y="528">Remaining vertices (7)</text>
+    <path d="M694 522H734" stroke="#cd5925" stroke-width="6"/><text x="748" y="528">Remaining edges (3)</text>
+  </g>
+</svg>

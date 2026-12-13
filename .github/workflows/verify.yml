@@ -1,0 +1,24 @@
+name: Verify graph and Lean proofs
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a
+        with:
+          persist-credentials: false
+      - name: Enumerate the graph and test the construction
+        run: |
+          python3 verify.py
+          python3 -m unittest -v
+      - uses: leanprover/lean-action@498ce7030982ff0e0cecd98a8f5a7c90615b4e41
+        with:
+          auto-config: "false"
+          build: "true"
+          use-github-cache: "false"
+          use-mathlib-cache: "false"
+      - name: Check the proof dependency reports
+        run: python3 audit.py

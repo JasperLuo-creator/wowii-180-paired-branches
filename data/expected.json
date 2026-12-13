@@ -1,0 +1,55 @@
+{
+  "vertices": 17,
+  "edges": 19,
+  "subsets_checked": 131072,
+  "independent_sets_including_empty": 4224,
+  "maximum_independent_sets": [
+    [
+      0,
+      2,
+      4,
+      6,
+      7,
+      10,
+      11,
+      12,
+      15,
+      16
+    ]
+  ],
+  "residual_independence_numbers": [
+    4
+  ],
+  "connected_dominating_sets": 768,
+  "bipartite_induced_sets_including_empty": 114688,
+  "edge_subsets_of_size_16": 969,
+  "spanning_trees": 75,
+  "maximum_leaf_trees": 40,
+  "even_counts_by_vertex": [
+    12,
+    5,
+    8,
+    9,
+    8,
+    9,
+    8,
+    8,
+    9,
+    8,
+    9,
+    9,
+    8,
+    9,
+    8,
+    9,
+    9
+  ],
+  "alpha": 10,
+  "beta": 4,
+  "gamma_connected": 9,
+  "L": 8,
+  "b": 16,
+  "M": 12,
+  "strengthening_deficit": 1,
+  "original_slack": 1
+}

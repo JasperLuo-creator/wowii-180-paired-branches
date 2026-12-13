@@ -1,0 +1,6 @@
+name = "paired_branches"
+version = "1.0.0"
+defaultTargets = ["Obstruction"]
+
+[[lean_lib]]
+name = "Obstruction"
