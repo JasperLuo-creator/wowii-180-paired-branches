@@ -1,5 +1,7 @@
 # The cost of fixing a maximum independent set
 
+[![Verify graph and Lean proofs](https://github.com/JasperLuo-creator/wowii-180-paired-branches/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/JasperLuo-creator/wowii-180-paired-branches/actions/workflows/verify.yml)
+
 [中文说明与证明](README.zh-CN.md) · [中文图解 PDF](Paired-Branches-CN.pdf) · [Full proof](PROOF.md) · [Lean source](Obstruction.lean) · [Prior work](PRIOR_ART.md)
 
 **A 17-vertex counterexample, an unbounded gap and an exact trade-off.**
@@ -7,7 +9,7 @@ Research note, 13 December 2026. Independent AI-assisted work, pending external 
 
 Can we find a large induced bipartite graph by starting with a maximum independent set, then choosing a second independent set from what remains? For the target in [Written on the Wall II, problem 180](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/), the answer is **no**, even when we can choose the best possible maximum set.
 
-This settles the [existential strengthening left open in the verification notes](https://github.com/YOUTH368/wowii-180/blob/d5e7b51abd68d05fb38c36a883f4dfb5e35c6ed9/verification/README.md). The original Graffiti.pc inequality holds on our examples. Its general case remains outside this result.
+This settles the [existential strengthening recorded on 7 December 2026](https://github.com/YOUTH368/wowii-180/blob/c93c79ba6a933edcf553f8e875fce3fa68546e91/verification/README.md). The original Graffiti.pc inequality holds on our examples. Its general case remains outside this result.
 
 ![A 17-vertex graph with its unique maximum independent set and the three remaining edges highlighted](data/witness.svg)
 
@@ -52,4 +54,6 @@ Use `python3` in place of `python` if needed. No Python package installation or 
 - **Written proof.** [PROOF.md](PROOF.md) covers the whole infinite family. The family induction, exact global invariants and translation between leaves and connected domination have not been formalized in Lean.
 - **Reproduction.** `python blocks.py 1` emits the base edge list. `python blocks.py 4` emits a chain, and `python blocks.py 7 --branching` emits a branching example. Labels begin at zero.
 
-The [workflow](.github/workflows/verify.yml) is configured for GitHub Actions. The checks were run locally on Windows with Python 3.12.14 and Lean 4.36.0. There is no claim of a hosted run, a smallest counterexample, peer review or priority beyond the [documented search](PRIOR_ART.md).
+The checks passed on Windows with Python 3.12.14 and Lean 4.36.0. [GitHub Actions reproduced them on Ubuntu 24.04](https://github.com/JasperLuo-creator/wowii-180-paired-branches/actions/runs/49100507620) at [commit 96102a0](https://github.com/JasperLuo-creator/wowii-180-paired-branches/commit/96102a04238d2bba1efd572a974e859a2648d9f6). The [workflow](.github/workflows/verify.yml) reruns on pushes and pull requests.
+
+The minimum order of a counterexample remains undetermined here. The [search log](PRIOR_ART.md) records the scope of the priority check. This preprint awaits external review.

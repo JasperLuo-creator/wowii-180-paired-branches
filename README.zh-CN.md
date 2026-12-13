@@ -1,12 +1,14 @@
 # 为什么先选最大独立集会失败
 
+[![Verify graph and Lean proofs](https://github.com/JasperLuo-creator/wowii-180-paired-branches/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/JasperLuo-creator/wowii-180-paired-branches/actions/workflows/verify.yml)
+
 [English](README.md) · [中文图解 PDF](Paired-Branches-CN.pdf) · [完整英文证明](PROOF.md) · [Lean 证明](Obstruction.lean) · [查重与来源](PRIOR_ART.md)
 
 **2026 年 12 月 13 日，研究预稿，待外部复核。**
 
 在一张图中，选两组互不重叠的点，每组内部都不能有相邻的点。要让两组合起来足够大，能不能先把第一组选到最大，再从剩下的点里选第二组？
 
-对于图论猜想 [Graffiti.pc 第 180 题](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) 要求的规模，答案是**不能**。即使允许从所有最大独立集中挑最有利的一个，这个策略也会失败。这个问题来自 [YOUTH368 的公开研究记录](https://github.com/YOUTH368/wowii-180/blob/d5e7b51abd68d05fb38c36a883f4dfb5e35c6ed9/verification/README.md) 末段。记录中已有一个 8 点例子，说明随便挑一个最大独立集可能不行，但留下了能否总挑到一个合适选择的问题。
+对于图论猜想 [Graffiti.pc 第 180 题](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) 要求的规模，答案是**不能**。即使允许从所有最大独立集中挑最有利的一个，这个策略也会失败。这个问题来自 [YOUTH368 于 2026 年 12 月 7 日公开的研究记录](https://github.com/YOUTH368/wowii-180/blob/c93c79ba6a933edcf553f8e875fce3fa68546e91/verification/README.md) 末段。记录中已有一个 8 点例子，说明随便挑一个最大独立集可能不行，但留下了能否总挑到一个合适选择的问题。
 
 ![17 点反例。实心点构成唯一最大独立集，橙色边是删掉该集合后剩下的三条边](data/witness.svg)
 
@@ -69,6 +71,8 @@ $$
 因此要达到原猜想的目标，第一组至少需要放弃 $\lceil k/2\rceil$ 个点，且此数足够。固定一个常数的退让幅度无法普遍修复这条证明路线。
 
 ## 4. 复现和验证范围
+
+本地 Windows 检查及 [GitHub Actions 上的 Ubuntu 24.04 复验](https://github.com/JasperLuo-creator/wowii-180-paired-branches/actions/runs/49100507620) 均已通过。可查阅[首次发布时的完整源码](https://github.com/JasperLuo-creator/wowii-180-paired-branches/tree/96102a04238d2bba1efd572a974e859a2648d9f6)。
 
 在项目根目录运行以下命令，Python 仅需标准库，Lean 版本锁定为 4.36.0。
 
